@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos Amatiel - Infografías</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background: white;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .header h1 {
+            color: #795341;
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .header p {
+            color: #795341;
+            font-size: 1.2rem;
+        }
+        
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .infografia-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        .infografia-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+        
+        .card-image {
+            width: 100%;
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        
+        .card-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .infografia-card:hover .card-overlay {
+            opacity: 1;
+        }
+        
+        .view-btn {
+            background: linear-gradient(45deg, white, #795341);
+            color: #795341;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        
+        .card-content {
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .card-title {
+            font-size: 1.5rem;
+            color: #795341;
+            margin-bottom: 10px;
+        }
+        
+        .card-description {
+            color: #795341;
+            line-height: 1.5;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+            
+            .container {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Productos Amatiel</h1>
+            <p>Galería de Infografías</p>
+        </div>
+        
+        <div class="gallery">
+            <a href="1.html" class="infografia-card">
+                <div class="card-image" style="background-image: url('Infografias/1.png');">
+                    <div class="card-overlay">
+                        <span class="view-btn">Ver Infografía</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Infografía 1</h3>
+                    <p class="card-description">Haz clic para ver la primera infografía</p>
+                </div>
+            </a>
+            
+            <a href="2.html" class="infografia-card">
+                <div class="card-image" style="background-image: url('Infografias/2.png');">
+                    <div class="card-overlay">
+                        <span class="view-btn">Ver Infografía</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Infografía 2</h3>
+                    <p class="card-description">Haz clic para ver la segunda infografía</p>
+                </div>
+            </a>
+            
+            <a href="3.html" class="infografia-card">
+                <div class="card-image" style="background-image: url('Infografias/3.png');">
+                    <div class="card-overlay">
+                        <span class="view-btn">Ver Infografía</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Infografía 3</h3>
+                    <p class="card-description">Haz clic para ver la tercera infografía</p>
+                </div>
+            </a>
+            
+            <a href="4.html" class="infografia-card">
+                <div class="card-image" style="background-image: url('Infografias/4.png');">
+                    <div class="card-overlay">
+                        <span class="view-btn">Ver Infografía</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Infografía 4</h3>
+                    <p class="card-description">Haz clic para ver la cuarta infografía</p>
+                </div>
+            </a>
+            
+            <a href="5.html" class="infografia-card">
+                <div class="card-image" style="background-image: url('Infografias/5.png');">
+                    <div class="card-overlay">
+                        <span class="view-btn">Ver Infografía</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Infografía 5</h3>
+                    <p class="card-description">Haz clic para ver la quinta infografía</p>
+                </div>
+            </a>
+            
+            <a href="6.html" class="infografia-card">
+                <div class="card-image" style="background-image: url('Infografias/6.png');">
+                    <div class="card-overlay">
+                        <span class="view-btn">Ver Infografía</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Infografía 6</h3>
+                    <p class="card-description">Haz clic para ver la sexta infografía</p>
+                </div>
+            </a>
+            
+            <a href="7.html" class="infografia-card">
+                <div class="card-image" style="background-image: url('Infografias/7.png');">
+                    <div class="card-overlay">
+                        <span class="view-btn">Ver Infografía</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Infografía 7</h3>
+                    <p class="card-description">Haz clic para ver la séptima infografía</p>
+                </div>
+            </a>
+            
+            <a href="8.html" class="infografia-card">
+                <div class="card-image" style="background-image: url('Infografias/8.png');">
+                    <div class="card-overlay">
+                        <span class="view-btn">Ver Infografía</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Infografía 8</h3>
+                    <p class="card-description">Haz clic para ver la octava infografía</p>
+                </div>
+            </a>
+
+            <a href="9.html" class="infografia-card">
+                <div class="card-image" style="background-image: url('Infografias/9.png');">
+                    <div class="card-overlay">
+                        <span class="view-btn">Ver Infografía</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Infografía 9</h3>
+                    <p class="card-description">Haz clic para ver la novena infografía</p>
+                </div>
+            </a>
+
+            <a href="10.html" class="infografia-card">
+                <div class="card-image" style="background-image: url('Infografias/10.png');">
+                    <div class="card-overlay">
+                        <span class="view-btn">Ver Infografía</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Infografía 10</h3>
+                    <p class="card-description">Haz clic para ver la décima infografía</p>
+                </div>
+            </a>
+
+            <a href="11.html" class="infografia-card">
+                <div class="card-image" style="background-image: url('Infografias/11.png');">
+                    <div class="card-overlay">
+                        <span class="view-btn">Ver Infografía</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Infografía 11</h3>
+                    <p class="card-description">Haz clic para ver la undécima infografía</p>
+                </div>
+            </a>
+
+            <a href="12.html" class="infografia-card">
+                <div class="card-image" style="background-image: url('Infografias/12.png');">
+                    <div class="card-overlay">
+                        <span class="view-btn">Ver Infografía</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Infografía 12</h3>
+                    <p class="card-description">Haz clic para ver la duodécima infografía</p>
+                </div>
+            </a>
+
+            <a href="13.html" class="infografia-card">
+                <div class="card-image" style="background-image: url('Infografias/13.png');">
+                    <div class="card-overlay">
+                        <span class="view-btn">Ver Infografía</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Infografía 13</h3>
+                    <p class="card-description">Haz clic para ver la decimotercera infografía</p>
+                </div>
+            </a>
+
+            <a href="14.html" class="infografia-card">
+                <div class="card-image" style="background-image: url('Infografias/14.png');">
+                    <div class="card-overlay">
+                        <span class="view-btn">Ver Infografía</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Infografía 14</h3>
+                    <p class="card-description">Haz clic para ver la decimocuarta infografía</p>
+                </div>
+            </a>
+
+            <a href="15.html" class="infografia-card">
+                <div class="card-image" style="background-image: url('Infografias/15.png');">
+                    <div class="card-overlay">
+                        <span class="view-btn">Ver Infografía</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Infografía 15</h3>
+                    <p class="card-description">Haz clic para ver la decimoquinta infografía</p>
+                </div>
+            </a>
+        </div>
+    </div>
+</body>
+</html>
